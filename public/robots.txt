@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sekolah.sch.id/sitemap.xml
+
